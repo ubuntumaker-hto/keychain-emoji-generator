@@ -1,6 +1,6 @@
 ﻿// =====================================================
 // Gerador de chaveiros e cards com emoji - NuRIA
-// Versão 8
+// Versão 8.1.0
 //
 // vermelho = corte
 // azul     = gravação
@@ -152,7 +152,7 @@ const MARGEM_PRANCHETA_MM = 8;
 
 const ESPESSURA_CORTE_MM = 0.15;
 const MARGEM_SVG_DOWNLOAD_MM = 2;
-const VERSAO_APP = "8";
+const VERSAO_APP = "8.1.0";
 
 
 
